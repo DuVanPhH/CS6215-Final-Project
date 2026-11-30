@@ -9,7 +9,7 @@ The Qiskit library is used for the static analysis baseline; the documentation c
 This repository contains 
 - main.pdf: the pdf of the main report
 - main.ipynb: the jupyter notebook file of the code
-- *.txt: the result of running 100 rounds of each parameter set
+- *.txt: the result of running 100 rounds of each parameter set. Each row contains 3 numbers: the original CNOT count, the static analysis optimizer CNOT count, and the LLM optimizer CNOT count. If you wish to reproduce the result in the report, these files are all that you need. The instruction to reproduce it is below.
 
 ## Reproducibility
 All that is required to reproduce the main result in the report is by running the cell right under full_run, right under the markdown cell that says "RUN THE CODE BELOW". 
